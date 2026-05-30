@@ -1,0 +1,8 @@
+numpy
+scipy
+torch
+gymnasium
+stable-baselines3
+streamlit
+pandas
+matplotlib
